@@ -1,0 +1,140 @@
+:root {
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --my-msg: #6366f1;
+  --other-msg: #f1f5f9;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor Principal */
+.app-container {
+  width: 100%;
+  max-width: 450px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+}
+
+/* Header */
+.chat-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+/* Pantalla de Login */
+.login-screen {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-screen h2 { margin: 0; font-size: 1.5rem; color: var(--primary); }
+
+/* Inputs y Botones Profesionales */
+input {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus { border-color: var(--primary); }
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover { background: var(--primary-hover); }
+
+button.secondary {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+/* Área de Mensajes */
+.messages-container {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #ffffff;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  position: relative;
+}
+
+.message-bubble.mine {
+  align-self: flex-end;
+  background: var(--my-msg);
+  color: white;
+  border-bottom-right-radius: 2px;
+}
+
+.message-bubble.other {
+  align-self: flex-start;
+  background: var(--other-msg);
+  color: var(--text-main);
+  border-bottom-left-radius: 2px;
+}
+
+.message-user {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  opacity: 0.9;
+}
+
+/* Input de Chat */
+.chat-input-area {
+  padding: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 10px;
+  background: white;
+}
+
+.chat-input-area input { flex: 1; }
